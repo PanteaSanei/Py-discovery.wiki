@@ -73,8 +73,8 @@ it's better to be meaningful.
 
 Numbers can't be at the beginning of a word.
 
-## Data types
-### 1. String
+# Data types
+## 1. String
 
 Strings are a block of letters beginning and ending with a ", and it has the ability of being bisected and we can retrieve an individual letter just by mentioning the [0] number of the letter inside the string array.
 
