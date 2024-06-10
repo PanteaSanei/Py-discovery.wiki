@@ -122,11 +122,61 @@ Booleans represent one of two values: True or False
 
 * / | Division | x / y 
 
-* % | Modulus | x % y 
+* % | Modulus | x % y (the remainder after a division)
 
 * ** | Exponentiation | x ** y 
 
 * // | Floor division | x // y
+
+# Comparison operators
+
+* '>' | Greater than
+
+* < | Less than
+
+* '>=' | Greater than or equal to
+
+* <= | Less than or equal to
+
+* == | Equal to
+
+* != | Not equal to
+
+# Conditional Statements
+
+## if/ else
+
+```
+if condition:
+  do this
+else:
+  do this
+```
+
+> important: don't forget to write the else statement without any indentation, because Python is sensitive to indentations, and if the "else" statement is also indented as the previous if statement commands. It doesn't get recognized and we will get an indentation error.
+
+## Nested if/ else statement
+
+```
+if condition:
+  if another condition:
+    do this
+  else:
+    do this
+else:
+  do this
+```
+
+## if/ elif/ else
+
+```
+if condition1:
+  do A
+elif condition2:
+  do B
+else:
+  do this
+```
 
 # Python Features
 
@@ -134,7 +184,7 @@ Booleans represent one of two values: True or False
 
 Python offers a powerful feature called f-strings (formatted string literals) to simplify string formatting and interpolation.
 
-To create an f-string, prefix the string with the letter “ f ”. The string itself can be formatted in much the same way that you would with [str.format()]. F-strings provide a concise and convenient way to embed Python expressions inside string literals for formatting.
+To create an f-string, prefix the string with the letter “ f ”. The string itself can be formatted as much as you would with [str.format()]. F-strings provide a concise and convenient way to embed Python expressions inside string literals for formatting.
 
 ```
 name = 'Pantea'
@@ -185,4 +235,63 @@ total_bill_float_final = total_bill_float * tip_percentage_float_final_final
 total_bill_float_final_final = total_bill_float_final / people_split_float
 total_bill_float_final_final_rounded = round(total_bill_float_final_final, 2)
 print(f"Each person should pay: ${total_bill_float_final_final_rounded}")
+```
+
+**Exercise 4** - BMI elif
+
+```
+height = float(input())  # in meters e.g., 1.55
+weight = int(input())  # in kilograms e.g., 72
+# Your code below this line 👇
+bmi = weight / (height * height)
+if bmi < 18.5:
+  print(f"Your BMI is {bmi}, you are underweight.")
+elif bmi < 25:
+  print(f"Your BMI is {bmi}, you have a normal weight.")
+elif bmi < 30:
+  print(f"Your BMI is {bmi}, you are slightly overweight.")
+elif bmi < 35:
+  print(f"Your BMI is {bmi}, you are obese.")
+else:
+  print(f"Your BMI is {bmi}, you are clinically obese.")
+```
+
+**Exersice 5** - Leap year
+
+Task: 
+Write a program that works out whether if a given year is a leap year. A normal year has 365 days, leap years have 366, with an extra day in February. The reason why we have leap years is really fascinating, [this video](https://www.youtube.com/watch?v=xX96xng7sAE) does it more justice.
+
+This is how you work out whether if a particular year is a leap year.
+
+on every year that is divisible by 4 with no remainder
+
+except every year that is evenly divisible by 100 with no remainder
+
+unless the year is also divisible by 400 with no remainder
+
+e.g. The year 2000:
+
+2000 ÷ 4 = 500 (Leap)
+
+2000 ÷ 100 = 20 (Not Leap)
+
+2000 ÷ 400 = 5 (Leap!)
+
+answer:
+```
+# Which year do you want to check?
+year = int(input())
+# 🚨 Don't change the code above 👆
+
+# Write your code below this line 👇
+leap="leap year"
+if year%4==0:
+  if year%100==0:
+    print("Not leap year")
+  else:
+    print("Leap year")
+elif year%400==0:
+  print("Leap year")
+else:
+  print("Not leap year")
 ```
