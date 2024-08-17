@@ -93,6 +93,14 @@ The default number of decimals is 0, meaning that the function will return the n
 
 Syntax: `round(number, digits)`
 
+## 10. Random Function
+
+Documentation: [Python_randomisation_documentation](https://docs.python.org/3/library/random.html)
+
+1. The first step is to import the module => `import random`
+2. Then according to the type of number we want to generate, one of the functions in the documentation can be used. => `random.randint(0,1)`<br/>
+**`random.random()` generates a random number which 0.0 <= X < 1**
+
 # Data types
 ## 1. String
 
@@ -222,6 +230,50 @@ else:
   print("Sorry, you have to grow taller before you can ride.")
 ```
 
+# Lists
+
+A list is just a set of square brackets with many items stored inside and those items can be any data type, even mixed data types.<br/>
+**random.choice(takes the list variable as input) is useful to generate one item of a list randomly.**<br/>
+## Index error
+When an index is requested to be shown from a list beyond its length, the index error happens.<br/>
+the most common example:<br/>
+```
+List= [item1,item2,item3]
+list_len= len(list)
+print(list[list_len] - 1) 
+```
+The error has been solved using -1 because the index starts from 0 while the length is counted from 1.<br/>
+**Negative index offset: in a list the last item index would be also -1 then to trace it from the end we have to count from -1!**
+## Nested Lists
+An interesting possibility of python is that we can combine two or more lists once again in another list.<br/>
+```
+fruits=['apple','banana']
+vegetables=['spinach','celery']
+dozen=[fruits,vegetables]
+
+#output: [['apple','banana'],['spinach','celery']]
+```
+# Loops
+## For Loop
+``` 
+student_scores = [150,142,185,186,59,47]
+max_score = 0
+for score in student_scores:
+  if score > max_score:
+    max_score = score
+print(max_score)
+```
+### Range() function with For loop
+```
+for number in range(1,10):
+    print(number)
+#output: 1,2,3,4,5,6,7,8,9
+```
+```
+for number in range (1,11,3):
+    print(number)
+#output: 1,4,7,10
+```
 # Python Features
 
 ## 1. F-Strings
@@ -402,3 +454,25 @@ if extra_cheese == "Y":
 print(f"Your final bill is: ${bill}.")
 ```
 
+**Exercise 07** - Rock Paper Scisssors
+
+```
+import random
+
+user_choice = int(input("What do you choose? Type 0 for Rock, 1 for Paper and 2 for Scissors!"))
+computer_choice = random.randint(0,2)
+print(f"Computer chose {computer_choice}")
+
+if user_choice >= 3 and user_choice < 0:
+  print("You typed an invalid number. you lose!")
+elif user_choice == 0 and computer_choice == 2:
+  print("You won!")
+elif computer_choice == 0 and user_choice == 2:
+  print("You lose!")
+elif computer_choice > user_choice:
+  print("You lose")
+elif user_choice > computer_choice:
+  print("You won!")
+elif computer_choice == user_choice:
+  print("It's a draw!")
+```
