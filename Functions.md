@@ -2,6 +2,59 @@
 ## Built-in Functions
 [Python Built-in functions resource](https://docs.python.org/3/library/functions.html)
 
+### Print Function
+`print ("The text to be printed")`
+
+> A string's beginning and end are identified with double quotations!
+
+**Dealing with single and double quotes in printing strings:**
+```
+print("A 'single quote' inside a double quote")
+print('A "double quote" inside a single quote')
+print("Alternatively you can just \"escape\" the quote")
+```
+
+### Input Function
+`input( "A prompt from the user")`
+
+> Nested functionality of input functionality: if we have a line of code as `print("Hello " + input("What is your name?"))`, it will ask the user about their name first and print their names afterward, then there's no need to define the input first and assign it to a variable and put the variable here!
+
+
+### Length Calculation of a string
+The `len()` function outputs the number of string characters.
+
+```
+numOfLetters = len("Angela")
+print(numOfLetters)
+```
+### Type() Function
+
+Python type() is a built-in function used to return the type of data stored in the objects or variables in the program. For example, if a variable contains a value of 45.5 then the type of that variable is float.
+
+### Str() Function
+
+str() is a built-in function in the Python programming language that is used to convert the specified value into a string datatype.
+
+### Float() Function
+
+Float is a function or reusable code in the Python programming language that converts values into floating point numbers.
+
+### Round function
+
+The round() function returns a floating point number that is a rounded version of the specified number, with the specified number of decimals.
+
+The default number of decimals is 0, meaning that the function will return the nearest integer.
+
+Syntax: `round(number, digits)`
+
+### Random Function
+
+Documentation: [Python_randomisation_documentation](https://docs.python.org/3/library/random.html)
+
+1. The first step is to import the module => `import random`
+2. Then according to the type of number we want to generate, one of the functions in the documentation can be used. => `random.randint(0,1)`<br/>
+**`random.random()` generates a random number which 0.0 <= X < 1**
+
 ## User-defined-functions (UDF)
 **1. Defining the Function**
 * Using the keyword "def" to define the function
