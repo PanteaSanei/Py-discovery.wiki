@@ -233,5 +233,12 @@ for number in range (1,11,3):
     print(number)
 #output: 1,4,7,10
 ```
-
+### While Loop
+```
+While something_is_true:
+    #Do Something repeatedly
+```
+`While not something_is_true:`<br/>
+by adding this not, while is being reversed and it means while the condition is not true!<br/>
+Be careful not to turn a while loop to an infinite loop, if the condition never changes its boolean state(T/F), it will be performed infinite times.<br/>
 
