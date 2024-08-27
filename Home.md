@@ -1,13 +1,27 @@
 Welcome to the Py-discovery wiki!
-# Syntax list
+# Basic Foundations
 
-**Add new line**
+## Python Features
+
+### 1. F-Strings
+
+Python offers a powerful feature called f-strings (formatted string literals) to simplify string formatting and interpolation.
+
+To create an f-string, prefix the string with the letter “ f ”. The string itself can be formatted as much as you would with [str.format()]. F-strings provide a concise and convenient way to embed Python expressions inside string literals for formatting.
+
+```
+name = 'Pantea'
+age = 24
+print(f"Hello, My name is {name} and I'm {age} years old.")
+```
+
+### 2. Add New Line
 
 Pringting a string in multiple lines is possible using \n.
 
 `print ("Hello world!\nHello world!")`
 
-**String Concatenation**
+### 3. String Concatenation
 
 Concatenating the strings is possible by using + between different strings.
 
@@ -17,11 +31,11 @@ Concatenating the strings is possible by using + between different strings.
 
 > Since Python is interpreted before running the best practice is to start debugging from the first line, because the other bugs are not shown unless the lines before are faultless.
 
-## 3. Comment
+### 4. Comment
 
 Use a # at the beginning of each line, and turn it into a comment.
 
-## Variables
+## Defining Variables
 
 Variables create an availability of reference to a specific value. It's like assigning numbers in a phonebook to different names, to know them later on and can refer to them.
 
@@ -46,24 +60,22 @@ it's better to be meaningful.
 
 Numbers can't be at the beginning of a word.
 
-
-
-# Data types
-## 1. String
+## Data types
+### 1. String
 
 Strings are a block of letters beginning and ending with a ", and it has the ability of being bisected and we can retrieve an individual letter just by mentioning the [0] number of the letter inside the string array.
 
-## 2. Integers
+### 2. Integers
 
 In Python, integers are zero, positive, or negative whole numbers without a fractional part and having unlimited precision, e.g. 0, 100, -10.
 
 > We can use underscores(_) as a comma(,) between three decimals. For 100,000,000 in Python, it could be written as 100_000_000 and the language interpreter these underscores as commas.
 
-## 3. Float numbers
+### 3. Float numbers
 
 Floating point numbers are decimal values or fractional numbers like 133.5, 2897.11, and 3571.213, whereas real numbers like 56, 2, and 33 are called integers.
 
-## 4. Boolean
+### 4. Boolean
 
 Booleans represent one of two values: True or False
 
@@ -83,7 +95,7 @@ Booleans represent one of two values: True or False
 
 * // | Floor division | x // y
 
-# Comparison operators
+## Comparison operators
 
 * '>' | Greater than
 
@@ -97,9 +109,9 @@ Booleans represent one of two values: True or False
 
 * != | Not equal to
 
-# Conditional Statements
+## Conditional Statements
 
-## if/ else
+### if/ else
 
 ```
 if condition:
@@ -110,7 +122,7 @@ else:
 
 > important: don't forget to write the else statement without any indentation, because Python is sensitive to indentations, and if the "else" statement is also indented as the previous if statement commands. It doesn't get recognized and we will get an indentation error.
 
-## Nested if/ else statement
+### Nested if/ else statement
 
 ```
 if condition:
@@ -122,7 +134,7 @@ else:
   do this
 ```
 
-## if/ elif/ else
+### if/ elif/ else
 
 ```
 if condition1:
@@ -133,7 +145,7 @@ else:
   do this
 ```
 
-## Multiple if
+### Multiple if
 
 ```
 if condition1:
@@ -177,11 +189,11 @@ else:
   print("Sorry, you have to grow taller before you can ride.")
 ```
 
-# Lists
+## Lists
 
 A list is just a set of square brackets with many items stored inside and those items can be any data type, even mixed data types.<br/>
 **random.choice(takes the list variable as input) is useful to generate one item of a list randomly.**<br/>
-## Index error
+### Index error
 When an index is requested to be shown from a list beyond its length, the index error happens.<br/>
 the most common example:<br/>
 ```
@@ -191,7 +203,7 @@ print(list[list_len] - 1)
 ```
 The error has been solved using -1 because the index starts from 0 while the length is counted from 1.<br/>
 **Negative index offset: in a list the last item index would be also -1 then to trace it from the end we have to count from -1!**
-## Nested Lists
+### Nested Lists
 An interesting possibility of python is that we can combine two or more lists once again in another list.<br/>
 ```
 fruits=['apple','banana']
@@ -200,8 +212,8 @@ dozen=[fruits,vegetables]
 
 #output: [['apple','banana'],['spinach','celery']]
 ```
-# Loops
-## For Loop
+## Loops
+### For Loop
 ``` 
 student_scores = [150,142,185,186,59,47]
 max_score = 0
@@ -210,7 +222,7 @@ for score in student_scores:
     max_score = score
 print(max_score)
 ```
-### Range() function with For loop
+**Range() function with For loop**
 ```
 for number in range(1,10):
     print(number)
@@ -220,19 +232,6 @@ for number in range(1,10):
 for number in range (1,11,3):
     print(number)
 #output: 1,4,7,10
-```
-# Python Features
-
-## 1. F-Strings
-
-Python offers a powerful feature called f-strings (formatted string literals) to simplify string formatting and interpolation.
-
-To create an f-string, prefix the string with the letter “ f ”. The string itself can be formatted as much as you would with [str.format()]. F-strings provide a concise and convenient way to embed Python expressions inside string literals for formatting.
-
-```
-name = 'Pantea'
-age = 24
-print(f"Hello, My name is {name} and I'm {age} years old.")
 ```
 
 
