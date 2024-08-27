@@ -235,3 +235,28 @@ for char in password_list:
 
 print(f"Your password is: {password}")
 ```
+### **Exercise 09** - Reeborg's world Hurdles race
+Reference: [Here.](https://reeborg.ca/reeborg.html?lang=en&mode=python&menu=worlds%2Fmenus%2Freeborg_intro_en.json&name=Hurdle%201&url=worlds%2Ftutorial_en%2Fhurdle1.json)
+
+```
+def turn_right():
+    turn_left()
+    turn_left()
+    turn_left()
+    
+def jump():
+    turn_left()
+    move()
+    turn_right()
+    move()
+    turn_right()
+    move()
+    turn_left()
+
+move()
+for i in range(1,7):
+    jump()
+    if i<6:
+        move()
+```
+![image](https://github.com/user-attachments/assets/bd428edf-e063-4018-a076-a6d2a6e53c4c)
