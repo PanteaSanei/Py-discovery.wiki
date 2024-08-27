@@ -1,17 +1,5 @@
 Welcome to the Py-discovery wiki!
 # Syntax list
-## 1. Print Function
-`print ("The text to be printed")`
-
-> A string's beginning and end are identified with double quotations!
-
-**Dealing with single and double quotes in printing strings:**
-
-```
-print("A 'single quote' inside a double quote")
-print('A "double quote" inside a single quote')
-print("Alternatively you can just \"escape\" the quote")
-```
 
 **Add new line**
 
@@ -29,26 +17,11 @@ Concatenating the strings is possible by using + between different strings.
 
 > Since Python is interpreted before running the best practice is to start debugging from the first line, because the other bugs are not shown unless the lines before are faultless.
 
-## 2. Input Function
-
-`input( "A prompt from the user")`
-
-> Nested functionality of input functionality: if we have a line of code as `print("Hello " + input("What is your name?"))`, it will ask the user about their name first and print their names afterward, then there's no need to define the input first and assign it to a variable and put the variable here!
-
 ## 3. Comment
 
 Use a # at the beginning of each line, and turn it into a comment.
 
-## 4. Length Calculation of a string
-
-The `len()` function outputs the number of string characters.
-
-```
-numOfLetters = len("Angela")
-print(numOfLetters)
-```
-
-## 5. Variables
+## Variables
 
 Variables create an availability of reference to a specific value. It's like assigning numbers in a phonebook to different names, to know them later on and can refer to them.
 
@@ -73,33 +46,7 @@ it's better to be meaningful.
 
 Numbers can't be at the beginning of a word.
 
-## 6. Type() Function
 
-Python type() is a built-in function used to return the type of data stored in the objects or variables in the program. For example, if a variable contains a value of 45.5 then the type of that variable is float.
-
-## 7. Str() Function
-
-str() is a built-in function in the Python programming language that is used to convert the specified value into a string datatype.
-
-## 8. Float() Function
-
-Float is a function or reusable code in the Python programming language that converts values into floating point numbers.
-
-## 9. Round function
-
-The round() function returns a floating point number that is a rounded version of the specified number, with the specified number of decimals.
-
-The default number of decimals is 0, meaning that the function will return the nearest integer.
-
-Syntax: `round(number, digits)`
-
-## 10. Random Function
-
-Documentation: [Python_randomisation_documentation](https://docs.python.org/3/library/random.html)
-
-1. The first step is to import the module => `import random`
-2. Then according to the type of number we want to generate, one of the functions in the documentation can be used. => `random.randint(0,1)`<br/>
-**`random.random()` generates a random number which 0.0 <= X < 1**
 
 # Data types
 ## 1. String
