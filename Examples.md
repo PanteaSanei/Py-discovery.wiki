@@ -260,3 +260,27 @@ for i in range(1,7):
         move()
 ```
 ![image](https://github.com/user-attachments/assets/bd428edf-e063-4018-a076-a6d2a6e53c4c)
+
+### **Exercise 10** - Reeborg's world Hurdles race II
+```
+def turn_right():
+    turn_left()
+    turn_left()
+    turn_left()
+    
+def jump():
+    turn_left()
+    move()
+    turn_right()
+    move()
+    turn_right()
+    move()
+    turn_left()
+
+while not at_goal():
+    if front_is_clear():
+        move()
+    else:
+        jump()
+```
+![image](https://github.com/user-attachments/assets/89a3783e-9242-4f54-8a2b-99cafc7a26c8)
