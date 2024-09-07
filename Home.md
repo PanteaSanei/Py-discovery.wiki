@@ -190,6 +190,7 @@ else:
 ```
 
 ## Lists
+[Google for education> Python Lists](https://developers.google.com/edu/python/lists#for-and-in)
 
 A list is just a set of square brackets with many items stored inside and those items can be any data type, even mixed data types.<br/>
 **random.choice(takes the list variable as input) is useful to generate one item of a list randomly.**<br/>
