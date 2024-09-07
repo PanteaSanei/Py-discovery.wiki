@@ -284,3 +284,76 @@ while not at_goal():
         jump()
 ```
 ![image](https://github.com/user-attachments/assets/89a3783e-9242-4f54-8a2b-99cafc7a26c8)
+
+### **Exercise 10** - Reeborg's world Hurdles race IV
+```
+def turn_right():
+    turn_left()
+    turn_left()
+    turn_left()
+    
+def jump():
+    turn_left()
+    while wall_on_right():
+        move()
+    turn_right()
+    move()
+    turn_right()
+    while front_is_clear():
+        move()
+    turn_left()
+
+while not at_goal():
+    if wall_in_front():
+        jump()
+    else:
+        move()
+```
+![image](https://github.com/user-attachments/assets/2256ff36-e69c-4e2b-8407-dd92235b4437)
+
+### **Exercise 10** - Reeborg's world maze
+**My Solution**
+```
+def turn_right():
+    turn_left()
+    turn_left()
+    turn_left()
+        
+
+while not at_goal():
+    if wall_on_right():
+        if wall_in_front():
+            turn_left()
+        else:
+            move()
+    elif front_is_clear():
+        while not wall_on_right():
+            if wall_in_front():
+                turn_right()
+                move()
+            else:
+                move()
+    else:
+        turn_right()
+        move()
+```
+**Lecture Solution**
+```
+def turn_right():
+    turn_left()
+    turn_left()
+    turn_left()
+
+while front_is_clear():
+    move()
+turn_left()
+
+while not at_goal():
+    if right_is_clear():
+        turn_right()
+        move()
+    elif front_is_clear():
+        move()
+    else:
+        turn_left()
+```
