@@ -72,3 +72,21 @@ def my_function():
 
 my_function()
 ```
+### Functions with Inputs
+```
+def my_function(*parameter1*, *parameter2*):
+    #Do this
+    #Then do this with *parameters*
+    #Finally do this
+
+my_function(*argument1, argument 2*)
+```
+**Arguments are positional, meaning their order is important and compatible with the function's parameters. **
+> **Keyword arguments**<br/>
+Using keyword arguments, we can have a less error-prone code, although it might be longer.<br/>
+```
+def my_function(p1,p2):
+    print(f"p1 is {p1} and p2 is {p2}")
+
+my_function(p1=2, p2=3)
+``` 
