@@ -109,6 +109,14 @@ Booleans represent one of two values: True or False
 
 * != | Not equal to
 
+## in and not in Operators
+Python’s in and not in operators allow you to quickly determine if a given value is or isn’t part of a collection of values. This type of check is common in programming, and it’s generally known as a membership test in Python. Therefore, these operators are known as membership operators.
+| Operator | Description                                                                 | Syntax                    |
+|----------|-----------------------------------------------------------------------------|----------------------------|
+| `in`     | Returns `True` if the target value *is* present in a collection of values. Otherwise, it returns `False`.  | `value in collection`       |
+| `not in` | Returns `True` if the target value is *not* present in a given collection of values. Otherwise, it returns `False`. | `value not in collection`   |
+
+[python-in-operator-reference](https://realpython.com/python-in-operator/)
 ## Conditional Statements
 
 ### if/ else
