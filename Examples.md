@@ -357,3 +357,106 @@ while not at_goal():
     else:
         turn_left()
 ```
+### **Exercise 11** - Hangman Game
+```
+HANGMANPICS = ['''
+  +---+
+      |
+      |
+      |
+      |
+      |
+=========''','''
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========''', '''
+  +---+
+  |   |
+  O   |
+      |
+      |
+      |
+=========''', '''
+  +---+
+  |   |
+  O   |
+  |   |
+      |
+      |
+=========''', '''
+  +---+
+  |   |
+  O   |
+ /|   |
+      |
+      |
+=========''', '''
+  +---+
+  |   |
+  O   |
+ /|\  |
+      |
+      |
+=========''', '''
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========''', '''
+  +---+
+  |   |
+  O   |
+ /|\  |
+ / \  |
+      |
+=========''']
+import random
+word_list = ['yoohoo', 'vibe', 'first']
+guess_count = 0
+
+chosen_word = random.choice(word_list)
+print(chosen_word)
+
+place_holder=""
+for position in range(len(chosen_word)):
+  place_holder += "-"
+print(place_holder)
+
+correct_letters = []
+game_over = False
+
+while not game_over:
+  guess = input("Guess a letter: ").lower()
+  display = ""
+  
+  for letter in chosen_word:
+    if letter == guess:
+      display += letter
+      correct_letters.append(guess)
+    elif letter in correct_letters:
+      display += letter
+    else:
+      display += "-"
+
+  print(display)
+  
+
+  if guess not in chosen_word:
+    guess_count += (+1)
+    if guess_count == 6:
+      game_over = True
+      print("You lose!")
+    
+
+  if "-" not in display:
+    game_over = True
+    print("You won!")
+
+  print(HANGMANPICS[guess_count])  
+```
