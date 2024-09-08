@@ -79,6 +79,12 @@ Floating point numbers are decimal values or fractional numbers like 133.5, 2897
 
 Booleans represent one of two values: True or False
 
+## Import
+
+### Import python modules
+`import module_name`
+### Import an external module 
+`from source_module import module_name`
 # Mathematical operations
 
 * "+" | Addition | x + y 
